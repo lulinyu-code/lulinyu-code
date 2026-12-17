@@ -50,9 +50,9 @@
 
 | 仓库 | 说明 | 主要技术 |
 | :--- | :--- | :------- |
-| [Data-Structures-and-Algorithms](https://github.com/lulinyu-code/Data-Structures-and-Algorithms) | 408 数据结构与算法实现，中文注释 + 复杂度分析 | C++ / Python |
-| [Python-Toolbox](https://github.com/lulinyu-code/Python-Toolbox) | 日常实用小工具集合 | Python |
-| [Postgraduate-Exam-Prep](https://github.com/lulinyu-code/Postgraduate-Exam-Prep) | 考研四科结构化笔记、公式速查与计划模板 | Markdown |
+| [Data-Structures](https://github.com/lulinyu-code/Data-Structures) | 408 数据结构与算法实现，中文注释 + 复杂度分析 | C++ / Python |
+| [Python-Utils](https://github.com/lulinyu-code/Python-Utils) | 日常实用小工具集合 | Python |
+| [Postgraduate-Prep](https://github.com/lulinyu-code/Postgraduate-Prep) | 考研四科结构化笔记、公式速查与计划模板 | Markdown |
 
 ---
 
