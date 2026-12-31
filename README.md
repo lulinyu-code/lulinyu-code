@@ -46,10 +46,26 @@
 
 ---
 
+## ⭐ 精选作品 (Featured)
+
+### [Detection-Eval](https://github.com/lulinyu-code/Detection-Eval) — 零依赖目标检测评估工具包
+
+从 Pascal VOC XML 解析到 IoU / NMS、TP/FP/FN 匹配、PR 曲线、VOC 11 点 / 全点插值 AP 与 COCO mAP@[.5:.95] 全链路手写实现，**仅用 Python 标准库**，附 CLI、SVG 绘图、11 项单元测试与可复现示例数据。
+
+```bash
+python -m detection_eval demo --out output/demo --coco
+# mAP@0.50 = 0.8181 · COCO mAP@[.5:.95] = 0.3811
+```
+
+![PR Curve](https://raw.githubusercontent.com/lulinyu-code/Detection-Eval/main/examples/demo_output/pr_curve.svg)
+
+---
+
 ## 📦 我的项目 (Projects)
 
 | 仓库 | 说明 | 主要技术 |
 | :--- | :--- | :------- |
+| **[Detection-Eval](https://github.com/lulinyu-code/Detection-Eval)** | **目标检测评估工具包：VOC/COCO mAP、PR 曲线、NMS，零第三方依赖，11 项测试通过** | **Python** |
 | [Data-Structures](https://github.com/lulinyu-code/Data-Structures) | 408 数据结构与算法实现，中文注释 + 复杂度分析 | C++ / Python |
 | [Python-Utils](https://github.com/lulinyu-code/Python-Utils) | 日常实用小工具集合 | Python |
 | [Postgraduate-Prep](https://github.com/lulinyu-code/Postgraduate-Prep) | 考研四科结构化笔记、公式速查与计划模板 | Markdown |
