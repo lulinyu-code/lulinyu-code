@@ -48,6 +48,15 @@
 
 ## ⭐ 精选作品 (Featured)
 
+### [Agent-Memory-Lab](https://github.com/lulinyu-code/Agent-Memory-Lab) — 大模型注意力与 Agent 记忆全栈实验台
+
+从零实现缩放点积 / 多头注意力、短期 token 窗口与 SQLite 长期记忆（相关度 + 重要性 + 时间衰减混合召回）、ReAct 工具调用循环，配原生 Web 前端与游戏 NPC 记忆对照实验（仅短期 0/3 → 分层记忆 3/3）。**零第三方依赖、零 API Key 即可完整演示**，附 11 项自动化测试与 30 分钟学习指南。
+
+```bash
+git clone https://github.com/lulinyu-code/Agent-Memory-Lab.git && cd Agent-Memory-Lab
+python server.py   # 打开 http://127.0.0.1:8080
+```
+
 ### [Detection-Eval](https://github.com/lulinyu-code/Detection-Eval) — 零依赖目标检测评估工具包
 
 从 Pascal VOC XML 解析到 IoU / NMS、TP/FP/FN 匹配、PR 曲线、VOC 11 点 / 全点插值 AP 与 COCO mAP@[.5:.95] 全链路手写实现，**仅用 Python 标准库**，附 CLI、SVG 绘图、11 项单元测试与可复现示例数据。
@@ -65,6 +74,7 @@ python -m detection_eval demo --out output/demo --coco
 
 | 仓库 | 说明 | 主要技术 |
 | :--- | :--- | :------- |
+| **[Agent-Memory-Lab](https://github.com/lulinyu-code/Agent-Memory-Lab)** | **注意力可视化 + Agent 分层记忆 + ReAct 全栈实验台，零依赖，11 项测试通过** | **Python / HTML / JS** |
 | **[Detection-Eval](https://github.com/lulinyu-code/Detection-Eval)** | **目标检测评估工具包：VOC/COCO mAP、PR 曲线、NMS，零第三方依赖，11 项测试通过** | **Python** |
 | [Data-Structures](https://github.com/lulinyu-code/Data-Structures) | 408 数据结构与算法实现，中文注释 + 复杂度分析 | C++ / Python |
 | [Python-Utils](https://github.com/lulinyu-code/Python-Utils) | 日常实用小工具集合 | Python |
